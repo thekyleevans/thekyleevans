@@ -2,7 +2,7 @@
 
 I build AI tools and mobile apps for problems I’ve run into myself.
 
-[Website](https://kylevans.com/) · [ChatGPT](https://chatgpt.com/u/thekyleevans) · [X](https://x.com/kyleevans)
+[Website](https://kylevans.com/) · [ChatGPT](https://chatgpt.com/u/thekyleevans) · [X](https://x.com/thekyleevans)
 
 ## Building
 
